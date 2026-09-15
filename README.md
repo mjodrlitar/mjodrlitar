@@ -1,5 +1,13 @@
-## Hi there 👋
+# Hi there!
+### My name's Maxim and I specialize in backend-dev. I have one and a half years of non-commercial development experience.
 
+My current stack is:
+
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+Currently, I'm learning Java and Spring for backend, as well as React for frontend.
 <!--
 **mjodrlitar/mjodrlitar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
