@@ -1,24 +1,17 @@
-# Hi there!
-### My name's Maxim and I specialize in backend-dev. I have one and a half years of non-commercial development experience.
+# Hi there! 👋
+### I'm Maxim, a backend developer. I have about one and a half years of non-commercial development experience in Go, and I'm now working with Java and Spring Boot as an intern at MoySklad (Lognex).
 
 My current stack is:
 
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?logo=apachekafka&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-Currently, I'm learning Java and Spring for backend, as well as React for frontend.
-<!--
-**mjodrlitar/mjodrlitar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+- REST and GraphQL APIs
+- Authentication and access control (JWT, sessions)
+- Caching with Redis and async sync via Kafka (Outbox, retry/DLT)
