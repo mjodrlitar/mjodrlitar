@@ -1,5 +1,5 @@
 # Hi there! 👋
-### I'm Maxim, a backend developer. I have about one and a half years of non-commercial development experience in Go, and I'm now working with Java and Spring Boot as an intern at MoySklad (Lognex).
+### I'm Maxim, a backend developer. I have about one and a half years of non-commercial development experience in Go, and also 2.5 months of experience in Java and Spring Boot as an intern at MoySklad (Lognex).
 
 My current stack is:
 
